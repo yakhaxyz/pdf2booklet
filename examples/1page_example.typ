@@ -1,0 +1,6 @@
+#set page("a5", margin: (x: 1cm, y: 1cm))
+
+= Page 1
+
+#lorem(50)
+
